@@ -1,1 +1,1 @@
-Welcome to the WowSup wiki!
+마크다운 언어로 작성
